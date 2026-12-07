@@ -47,3 +47,33 @@ cmp reproduced_s7_s8/table_s8.csv "$DATA/results/table_s8.csv"
 ```
 
 This reproduces the tables from archived outputs. The upstream Gorina launchers and their staging requirements are documented in [coverage replay](../network_analysis/coverage_replay/README.md) and [WEKA replay](../scaffold_transfer/weka_replay/README.md).
+
+## Additional revision analyses
+
+The companion archive `08_SET_M33_final_revision.tar.gz`
+is prepared for the forthcoming Zenodo data update.
+
+It contains:
+
+- `permutation_test/`: archived inputs, analysis script,
+  null histograms, concordance statistics, permutation results
+  and execution logs for seeds 42 and 2026.
+- `kpn5_candidate_ranking/`: historical and corrected predictions,
+  historical replay validation, global candidate rankings and
+  a separate table for the synthesized candidates.
+- `environment_info.txt`: reference computational environment.
+- `SHA256SUMS`: archive-wide integrity manifest.
+
+The reference environment was Python 3.6.9 with NumPy 1.13.3.
+
+After extracting the archive, verify its integrity:
+
+```bash
+DATA=/path/to/08_SET_M33_final_revision
+(cd "$DATA" && sha256sum -c SHA256SUMS)
+```
+
+See `REPRODUCIBILITY.md` for execution commands.
+
+The DOI will be updated after publication of the new
+Zenodo data version.

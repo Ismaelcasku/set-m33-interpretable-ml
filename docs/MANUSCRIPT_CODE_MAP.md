@@ -18,6 +18,8 @@
 | Figure 2 SHAP heatmaps | `publication_figures/` | `generate_historical_figures.py`, `source_data/shap_heatmaps/` |
 | Figure 3 grouped Euclidean UMAP | `publication_figures/` | `generate_historical_figures.py`, `source_data/historical_umap/` |
 | Supplementary SHAP top-20 panels | `publication_figures/` | `generate_historical_figures.py`, `source_data/shap_top20/` |
-
-
 | Tables S2.1–S2.3 | `post_weka_robustness/s2_tables/` | `recalculate_s2.py`, `aggregate.py`, `METHODS.md` |
+| Table S6: PageRank-L33 sensitivity | `network_analysis/l33_sensitivity/` | `summarize_table_s6.py` |
+| Tables S7-S8: scaffold coverage and rank concordance | `scaffold_transfer/` | `summarize_predictions.py` |
+| Linear-to-tetramer permutation analysis | `final_revision/permutation_test/` | `scripts/permutation_test.py` |
+| Historical versus corrected K. pneumoniae +5 candidate rankings | `final_revision/kpn5_candidate_ranking/` | `scripts/compare_candidate_rankings.py` |

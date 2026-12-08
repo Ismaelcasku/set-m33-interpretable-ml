@@ -2,7 +2,9 @@
 
 GitHub contains analysis code, configuration, environment files, tests and publication-figure material. Zenodo contains study data, fitted models and numerical outputs.
 
-Study-data archive: https://doi.org/10.5281/zenodo.24281130
+Study-data archive: https://doi.org/10.5281/zenodo.24946273
+
+All versions: https://doi.org/10.5281/zenodo.20530642
 
 | Package | Contents |
 |---|---|
@@ -12,6 +14,8 @@ Study-data archive: https://doi.org/10.5281/zenodo.24281130
 | 04 | Leakage-controlled validation results |
 | 05 | Surrogate, SHAP, UMAP, HSPN robustness and S2 outputs |
 | 06 | Similarity networks and candidate-selection outputs |
+| 07 | Archived inputs and numerical results for Tables S6-S8 |
+| 08 | Permutation testing and historical versus corrected candidate rankings |
 
 ## Interpretability inputs
 
@@ -29,7 +33,7 @@ Place the eleven full-descriptor CSVs in `leakage_controlled_validation/input/`,
 
 ## Supplementary Tables S6–S8
 
-The companion data package `SET_M33_S6_S8_data.tar.gz` contains archived inputs, reference CSV outputs and SHA-256 checksums. After extracting it, run the following from the repository root, using Python 3.9 or newer. Replace the path with the actual extraction path.
+The companion data package `07_SET_M33_S6_S8_data.tar.gz` contains archived inputs, reference CSV outputs and SHA-256 checksums. After extracting it, run the following from the repository root, using Python 3.9 or newer. Replace the path with the actual extraction path.
 
 ```bash
 DATA=/path/to/SET_M33_S6_S8_data
@@ -51,7 +55,7 @@ This reproduces the tables from archived outputs. The upstream Gorina launchers 
 ## Additional revision analyses
 
 The companion archive `08_SET_M33_final_revision.tar.gz`
-is prepared for the forthcoming Zenodo data update.
+is available in the published study-data archive.
 
 It contains:
 
@@ -75,5 +79,4 @@ DATA=/path/to/08_SET_M33_final_revision
 
 See `REPRODUCIBILITY.md` for execution commands.
 
-The DOI will be updated after publication of the new
-Zenodo data version.
+The reference data version is https://doi.org/10.5281/zenodo.24946273.

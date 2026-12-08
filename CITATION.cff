@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated SET-M33 manuscript and Zenodo study-data archive."
+message: "If you use this software, please cite the associated SET-M33 manuscript and Zenodo study-data archive (https://doi.org/10.5281/zenodo.24946273)."
 title: "SET-M33 interpretable machine-learning analyses"
 type: software
 authors:
